@@ -23,7 +23,6 @@ LLM Calories Tracker is now a Django-based web application designed to help user
 The Django project is configured to reuse the existing `calories.db` file, and the tracker models are now represented through Django migrations so the schema is owned by Django going forward.
 
 ## Areas for Improvement
-- **LLM Accuracy**: The LLaMA 3.2 GGUF model used for calorie estimation is not very accurate. With proper fine-tuning, the accuracy can be greatly improved.
 - **Improved Prediction Model**: The current forecasting method is simplistic. It could be enhanced by incorporating more sophisticated models trained on larger datasets.
 
 ## Images
