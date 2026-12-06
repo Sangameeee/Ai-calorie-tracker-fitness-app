@@ -27,7 +27,7 @@ The Django project is configured to reuse the existing `calories.db` file, and t
 
 ## Images
 
-![Screenshot](https://github.com/Sangameeee/Ai-calorie-tracker/blob/main/screenshots/1.png)
+![Screenshot](https://github.com/Sangameeee/Ai-calorie-tracker/blob/main/screenshots/1.jpg)
 
 ![Screenshot](https://github.com/Sangameeee/Ai-calorie-tracker/blob/main/screenshots/2.png)
 
